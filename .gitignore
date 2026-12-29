@@ -2,4 +2,4 @@
 data/
 *.csv
 .env
-.ipynb_checkpoins/
+.ipynb_checkpoints/
